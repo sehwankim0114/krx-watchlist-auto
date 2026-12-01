@@ -1,7 +1,7 @@
 {
   "version": "2026-10-18-v8.8-current-universe-official-da-supply-overlay-audit",
   "status": "AUDIT_ONLY_NOT_FOR_GPT_DISPLAY",
-  "source_build_id": "20261202T005607+0900-2611645d97",
+  "source_build_id": "20261202T013927+0900-aac2bdedaf",
   "basis_date": "2026-11-30",
   "limited_ticker_count": 50,
   "ev_ebitda_missing_exact_da_count": 39,
@@ -15,7 +15,7 @@
       "ticker": "000080",
       "name": "하이트진로",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -32,8 +32,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -47,12 +46,11 @@
       "ticker": "000100",
       "name": "유한양행",
       "market": "KOSPI",
-      "missing_component_count": 2,
+      "missing_component_count": 1,
       "missing_components": [
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
-      "single_blocker": false,
+      "single_blocker": true,
       "raw_source_ticker": "000100",
       "raw_source_mode": "UNAVAILABLE",
       "raw_source_status": "LIMITED_RAW_SOURCE",
@@ -64,11 +62,10 @@
       "ticker": "000270",
       "name": "기아",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "000270",
@@ -82,11 +79,10 @@
       "ticker": "002350",
       "name": "넥센타이어",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "002350",
@@ -133,11 +129,10 @@
       "ticker": "003670",
       "name": "포스코퓨처엠",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "003670",
@@ -150,6 +145,37 @@
     {
       "ticker": "004370",
       "name": "농심",
+      "market": "KOSPI",
+      "missing_component_count": 16,
+      "missing_components": [
+        "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
+        "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
+        "순이익 흐름:MISSING_EARNINGS_TREND",
+        "영업이익률:MISSING_MARGIN",
+        "ROE:MISSING_ROE",
+        "부채비율:MISSING_DEBT_RATIO",
+        "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
+        "PER:MISSING_PER",
+        "PBR:MISSING_PBR_OR_ROE",
+        "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
+        "PSR 또는 대체 가치지표:MISSING_PSR_INPUT",
+        "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
+        "최근 3년 영업이익 성장률:MISSING_3Y_OP",
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
+        "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
+      ],
+      "single_blocker": false,
+      "raw_source_ticker": "",
+      "raw_source_mode": "UNAVAILABLE",
+      "raw_source_status": "",
+      "annual_source_year": "",
+      "deep_fs_div": "",
+      "da_recovery_lane": "RAW_SOURCE_UNAVAILABLE"
+    },
+    {
+      "ticker": "005257",
+      "name": "녹십자홀딩스2우",
       "market": "KOSPI",
       "missing_component_count": 17,
       "missing_components": [
@@ -169,39 +195,6 @@
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
         "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
-      ],
-      "single_blocker": false,
-      "raw_source_ticker": "",
-      "raw_source_mode": "UNAVAILABLE",
-      "raw_source_status": "",
-      "annual_source_year": "",
-      "deep_fs_div": "",
-      "da_recovery_lane": "RAW_SOURCE_UNAVAILABLE"
-    },
-    {
-      "ticker": "005257",
-      "name": "녹십자홀딩스2우",
-      "market": "KOSPI",
-      "missing_component_count": 18,
-      "missing_components": [
-        "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
-        "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
-        "순이익 흐름:MISSING_EARNINGS_TREND",
-        "영업이익률:MISSING_MARGIN",
-        "ROE:MISSING_ROE",
-        "부채비율:MISSING_DEBT_RATIO",
-        "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
-        "PER:MISSING_PER",
-        "PBR:MISSING_PBR_OR_ROE",
-        "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
-        "PSR 또는 대체 가치지표:MISSING_PSR_INPUT",
-        "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-        "최근 3년 영업이익 성장률:MISSING_3Y_OP",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY",
         "수급·공시부담:SUPPLY_LIMITED_NO_POSITIVE_EVIDENCE"
       ],
       "single_blocker": false,
@@ -216,11 +209,10 @@
       "ticker": "005300",
       "name": "롯데칠성",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "005300",
@@ -234,7 +226,7 @@
       "ticker": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -251,8 +243,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -266,12 +257,11 @@
       "ticker": "005940",
       "name": "NH투자증권",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "005940",
@@ -285,12 +275,11 @@
       "ticker": "006360",
       "name": "GS건설",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
         "EV/EBITDA:EV_EBITDA_INPUT:EMPTY_AS_ZERO:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "006360",
@@ -304,7 +293,7 @@
       "ticker": "007070",
       "name": "GS리테일",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -321,8 +310,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -336,11 +324,10 @@
       "ticker": "008770",
       "name": "호텔신라",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "008770",
@@ -354,7 +341,7 @@
       "ticker": "008870",
       "name": "금비",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -371,8 +358,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -386,12 +372,11 @@
       "ticker": "009540",
       "name": "HD한국조선해양",
       "market": "KOSPI",
-      "missing_component_count": 2,
+      "missing_component_count": 1,
       "missing_components": [
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
-      "single_blocker": false,
+      "single_blocker": true,
       "raw_source_ticker": "009540",
       "raw_source_mode": "UNAVAILABLE",
       "raw_source_status": "LIMITED_RAW_SOURCE",
@@ -403,12 +388,11 @@
       "ticker": "010640",
       "name": "진양폴리",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "010640",
@@ -457,11 +441,10 @@
       "ticker": "012450",
       "name": "한화에어로스페이스",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "012450",
@@ -475,12 +458,11 @@
       "ticker": "016360",
       "name": "삼성증권",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "016360",
@@ -494,11 +476,10 @@
       "ticker": "018260",
       "name": "삼성에스디에스",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:EMPTY_AS_ZERO:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "018260",
@@ -512,7 +493,7 @@
       "ticker": "026960",
       "name": "동서",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -529,8 +510,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -561,7 +541,7 @@
       "ticker": "030200",
       "name": "KT",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -578,8 +558,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -593,12 +572,11 @@
       "ticker": "032350",
       "name": "롯데관광개발",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "032350",
@@ -612,11 +590,10 @@
       "ticker": "032640",
       "name": "LG유플러스",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "032640",
@@ -630,12 +607,11 @@
       "ticker": "032830",
       "name": "삼성생명",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "032830",
@@ -648,6 +624,53 @@
     {
       "ticker": "033780",
       "name": "KT&G",
+      "market": "KOSPI",
+      "missing_component_count": 16,
+      "missing_components": [
+        "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
+        "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
+        "순이익 흐름:MISSING_EARNINGS_TREND",
+        "영업이익률:MISSING_MARGIN",
+        "ROE:MISSING_ROE",
+        "부채비율:MISSING_DEBT_RATIO",
+        "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
+        "PER:MISSING_PER",
+        "PBR:MISSING_PBR_OR_ROE",
+        "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
+        "PSR 또는 대체 가치지표:MISSING_PSR_INPUT",
+        "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
+        "최근 3년 영업이익 성장률:MISSING_3Y_OP",
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
+        "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
+      ],
+      "single_blocker": false,
+      "raw_source_ticker": "",
+      "raw_source_mode": "UNAVAILABLE",
+      "raw_source_status": "",
+      "annual_source_year": "",
+      "deep_fs_div": "",
+      "da_recovery_lane": "RAW_SOURCE_UNAVAILABLE"
+    },
+    {
+      "ticker": "034730",
+      "name": "SK",
+      "market": "KOSPI",
+      "missing_component_count": 1,
+      "missing_components": [
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
+      ],
+      "single_blocker": true,
+      "raw_source_ticker": "034730",
+      "raw_source_mode": "UNAVAILABLE",
+      "raw_source_status": "LIMITED_RAW_SOURCE",
+      "annual_source_year": "2025",
+      "deep_fs_div": "CFS",
+      "da_recovery_lane": ""
+    },
+    {
+      "ticker": "035250",
+      "name": "강원랜드",
       "market": "KOSPI",
       "missing_component_count": 17,
       "missing_components": [
@@ -667,56 +690,6 @@
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
         "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
-      ],
-      "single_blocker": false,
-      "raw_source_ticker": "",
-      "raw_source_mode": "UNAVAILABLE",
-      "raw_source_status": "",
-      "annual_source_year": "",
-      "deep_fs_div": "",
-      "da_recovery_lane": "RAW_SOURCE_UNAVAILABLE"
-    },
-    {
-      "ticker": "034730",
-      "name": "SK",
-      "market": "KOSPI",
-      "missing_component_count": 2,
-      "missing_components": [
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
-      ],
-      "single_blocker": false,
-      "raw_source_ticker": "034730",
-      "raw_source_mode": "UNAVAILABLE",
-      "raw_source_status": "LIMITED_RAW_SOURCE",
-      "annual_source_year": "2025",
-      "deep_fs_div": "CFS",
-      "da_recovery_lane": ""
-    },
-    {
-      "ticker": "035250",
-      "name": "강원랜드",
-      "market": "KOSPI",
-      "missing_component_count": 18,
-      "missing_components": [
-        "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
-        "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
-        "순이익 흐름:MISSING_EARNINGS_TREND",
-        "영업이익률:MISSING_MARGIN",
-        "ROE:MISSING_ROE",
-        "부채비율:MISSING_DEBT_RATIO",
-        "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
-        "PER:MISSING_PER",
-        "PBR:MISSING_PBR_OR_ROE",
-        "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
-        "PSR 또는 대체 가치지표:MISSING_PSR_INPUT",
-        "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-        "최근 3년 영업이익 성장률:MISSING_3Y_OP",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY",
         "수급·공시부담:SUPPLY_LIMITED_NO_POSITIVE_EVIDENCE"
       ],
       "single_blocker": false,
@@ -748,12 +721,11 @@
       "ticker": "035720",
       "name": "카카오",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "035720",
@@ -767,11 +739,10 @@
       "ticker": "047810",
       "name": "한국항공우주",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "047810",
@@ -802,12 +773,11 @@
       "ticker": "069960",
       "name": "현대백화점",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "069960",
@@ -821,12 +791,11 @@
       "ticker": "071050",
       "name": "한국금융지주",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "071050",
@@ -857,7 +826,7 @@
       "ticker": "090435",
       "name": "아모레퍼시픽우",
       "market": "KOSPI",
-      "missing_component_count": 18,
+      "missing_component_count": 17,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -875,7 +844,6 @@
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
         "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY",
         "수급·공시부담:SUPPLY_LIMITED_NO_POSITIVE_EVIDENCE"
       ],
       "single_blocker": false,
@@ -890,11 +858,10 @@
       "ticker": "097950",
       "name": "CJ제일제당",
       "market": "KOSPI",
-      "missing_component_count": 3,
+      "missing_component_count": 2,
       "missing_components": [
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "097950",
@@ -925,12 +892,11 @@
       "ticker": "161890",
       "name": "한국콜마",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "161890",
@@ -961,12 +927,11 @@
       "ticker": "259960",
       "name": "크래프톤",
       "market": "KOSPI",
-      "missing_component_count": 4,
+      "missing_component_count": 3,
       "missing_components": [
         "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
         "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
       "single_blocker": false,
       "raw_source_ticker": "259960",
@@ -980,7 +945,7 @@
       "ticker": "271560",
       "name": "오리온",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -997,8 +962,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -1012,12 +976,11 @@
       "ticker": "278470",
       "name": "에이피알",
       "market": "KOSPI",
-      "missing_component_count": 2,
+      "missing_component_count": 1,
       "missing_components": [
-        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT"
       ],
-      "single_blocker": false,
+      "single_blocker": true,
       "raw_source_ticker": "278470",
       "raw_source_mode": "UNAVAILABLE",
       "raw_source_status": "LIMITED_RAW_SOURCE",
@@ -1029,7 +992,7 @@
       "ticker": "280360",
       "name": "롯데웰푸드",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -1046,8 +1009,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -1061,7 +1023,7 @@
       "ticker": "282330",
       "name": "BGF리테일",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -1078,8 +1040,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",
@@ -1093,7 +1054,7 @@
       "ticker": "451800",
       "name": "한화리츠",
       "market": "KOSPI",
-      "missing_component_count": 17,
+      "missing_component_count": 16,
       "missing_components": [
         "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
         "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -1110,8 +1071,7 @@
         "최근 3년 영업이익 성장률:MISSING_3Y_OP",
         "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
         "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-        "하루평균 절대등락률:MISSING_ELASTICITY"
+        "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE"
       ],
       "single_blocker": false,
       "raw_source_ticker": "",

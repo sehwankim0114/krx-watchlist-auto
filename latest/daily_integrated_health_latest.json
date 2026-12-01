@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "checker_version": "2026-10-17-v8.7-production-worker-health",
-  "generated_at_kst": "2026-12-01T22:01:21+09:00",
+  "generated_at_kst": "2026-12-01T22:07:27+09:00",
   "status": "PASS",
   "critical_count": 0,
   "warning_count": 0,
   "context": {
-    "build_id": "20261201T215614+0900-7b691fd678",
+    "build_id": "20261201T220130+0900-a18c0d4ef0",
     "rules_version": "2026-07-14-v8.0-request-time-position-alignment",
     "rules_sha256": "f96806bab26cedffa87a5749ebef0c04548871f8f28a22bac77a7e0b280f3fdf",
-    "source_commit_sha": "7b691fd67865cedd6cec294e425e1225742c7598",
+    "source_commit_sha": "a18c0d4ef029ab20df682d1adc67d6dd9de2c5a9",
     "payload_limits_bytes": {
       "kospi_watchlist": 90000,
       "kosdaq_watchlist": 50000,
@@ -71,7 +71,7 @@
       "severity": "ERROR",
       "message": "kospi_watchlist 응답 크기가 시장별 안전 범위입니다.",
       "details": {
-        "bytes": 75047,
+        "bytes": 75055,
         "limit": 90000,
         "market": "KR"
       }
@@ -215,7 +215,7 @@
       "severity": "ERROR",
       "message": "kosdaq_watchlist 응답 크기가 시장별 안전 범위입니다.",
       "details": {
-        "bytes": 36127,
+        "bytes": 36135,
         "limit": 50000,
         "market": "KR"
       }
@@ -450,7 +450,7 @@
       "severity": "ERROR",
       "message": "Worker 경량 매니페스트 응답 크기가 안전 범위입니다.",
       "details": {
-        "bytes": 26268,
+        "bytes": 26276,
         "limit": 65000
       }
     },

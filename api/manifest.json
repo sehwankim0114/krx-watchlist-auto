@@ -1,8 +1,8 @@
 {
   "schema_version": "4.2",
-  "build_id": "20261023T094704+0900-44ceef8817",
-  "generated_at_kst": "2026-10-23T09:47:04+09:00",
-  "source_commit_sha": "44ceef881703648be1d646cc14144b7214dda3d8",
+  "build_id": "20261201T200111+0900-6824dbdd3b",
+  "generated_at_kst": "2026-12-01T20:01:11+09:00",
+  "source_commit_sha": "6824dbdd3b91f2e59c89d10ce1811ec0e8e33877",
   "status": "STALE_OFFICIAL",
   "api_sync_ok": true,
   "safe_to_analyze_as_latest": false,
@@ -2041,7 +2041,7 @@
       "source_file": "latest/kospi_monthly_cycle_candidates_latest.csv",
       "overlay_source_file": null,
       "status": "OK",
-      "row_count": 323,
+      "row_count": 321,
       "required": false,
       "default_output": false,
       "explicit_request_only": true,
@@ -2774,8 +2774,8 @@
       "compact_payload": true,
       "preferred_default_action": true,
       "operation_id": "getKospiWatchlist",
-      "payload_size_bytes": 57614,
-      "candidate_analysis_date": "2026-10-21",
+      "payload_size_bytes": 57513,
+      "candidate_analysis_date": "2026-10-22",
       "current_basis_selected": true,
       "presentation_policy": {
         "format_contract": "improvement_plan_2_final",
@@ -2931,8 +2931,8 @@
       "compact_payload": true,
       "preferred_default_action": true,
       "operation_id": "getKosdaqWatchlist",
-      "payload_size_bytes": 26168,
-      "candidate_analysis_date": "2026-10-21",
+      "payload_size_bytes": 25837,
+      "candidate_analysis_date": "2026-10-22",
       "current_basis_selected": true,
       "presentation_policy": {
         "format_contract": "improvement_plan_2_final",
@@ -3469,16 +3469,16 @@
         "api_file": "api/kospi_watchlist.json",
         "operation_id": "getKospiWatchlist",
         "row_count": 30,
-        "payload_size_bytes": 57614,
-        "candidate_analysis_date": "2026-10-21"
+        "payload_size_bytes": 57513,
+        "candidate_analysis_date": "2026-10-22"
       },
       {
         "table_id": "kosdaq_watchlist",
         "api_file": "api/kosdaq_watchlist.json",
         "operation_id": "getKosdaqWatchlist",
         "row_count": 10,
-        "payload_size_bytes": 26168,
-        "candidate_analysis_date": "2026-10-21"
+        "payload_size_bytes": 25837,
+        "candidate_analysis_date": "2026-10-22"
       }
     ]
   },
@@ -3494,21 +3494,21 @@
         "market_scope": "KR",
         "row_count": 30,
         "sector_theme_nonempty_rows": 0,
-        "payload_size_bytes": 64490
+        "payload_size_bytes": 64387
       },
       {
         "filename": "kosdaq_watchlist.json",
         "market_scope": "KR",
         "row_count": 10,
         "sector_theme_nonempty_rows": 0,
-        "payload_size_bytes": 29807
+        "payload_size_bytes": 29472
       },
       {
         "filename": "us_watchlist.json",
         "market_scope": "US",
         "row_count": 30,
         "sector_theme_nonempty_rows": 30,
-        "payload_size_bytes": 93894
+        "payload_size_bytes": 93906
       }
     ]
   },
@@ -3517,7 +3517,7 @@
     "status": "OK",
     "source": "KRX_KIND_LISTED_COMPANY",
     "source_url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download&searchType=13",
-    "generated_at_kst": "2026-10-23T09:47:04+09:00",
+    "generated_at_kst": "2026-12-01T20:01:11+09:00",
     "cache_mode": "LIVE_REFRESH",
     "regular_session_minutes": 390,
     "column_label": "평균거래량·분당거래금",
@@ -3528,7 +3528,7 @@
         "row_count": 30,
         "sector_theme_matched": 30,
         "sector_theme_coverage_pct": 100.0,
-        "payload_size_bytes": 66525
+        "payload_size_bytes": 66513
       },
       {
         "table_id": "kosdaq_watchlist",
@@ -3536,7 +3536,7 @@
         "row_count": 10,
         "sector_theme_matched": 10,
         "sector_theme_coverage_pct": 100.0,
-        "payload_size_bytes": 31683
+        "payload_size_bytes": 31430
       }
     ]
   },
@@ -3552,8 +3552,8 @@
         "api_file": "api/kospi_watchlist.json",
         "row_count": 30,
         "recommendation_display_changes": 0,
-        "normalized_keyword_rows": 25,
-        "payload_size_bytes": 69871,
+        "normalized_keyword_rows": 26,
+        "payload_size_bytes": 69863,
         "payload_size_limit_bytes": 90000
       },
       {
@@ -3561,8 +3561,8 @@
         "api_file": "api/kosdaq_watchlist.json",
         "row_count": 10,
         "recommendation_display_changes": 0,
-        "normalized_keyword_rows": 10,
-        "payload_size_bytes": 33605,
+        "normalized_keyword_rows": 9,
+        "payload_size_bytes": 33314,
         "payload_size_limit_bytes": 50000
       },
       {
@@ -3571,7 +3571,7 @@
         "row_count": 30,
         "recommendation_display_changes": 30,
         "normalized_keyword_rows": 0,
-        "payload_size_bytes": 99118,
+        "payload_size_bytes": 99152,
         "payload_size_limit_bytes": 110000
       }
     ]
@@ -3630,11 +3630,11 @@
   },
   "runtime_freshness_gate": {
     "version": "2026-07-14-v7.7-runtime-freshness-gate",
-    "evaluated_at_kst": "2026-12-01T15:07:01+09:00",
+    "evaluated_at_kst": "2026-12-01T20:01:11+09:00",
     "publication_cutoff_kst": "08:30",
     "expected_official_trading_date": "2026-11-30",
-    "kospi_actual_date": "2026-10-21",
-    "kosdaq_actual_date": "2026-10-21",
+    "kospi_actual_date": "2026-10-22",
+    "kosdaq_actual_date": "2026-10-22",
     "same_market_date": true,
     "official_fresh_now": false,
     "api_sync_ok": true,
@@ -3646,8 +3646,8 @@
       "KOSDAQ_BEHIND_EXPECTED",
       "NEWER_REQUEST_PRICE_OVER_OLDER_ANALYSIS"
     ],
-    "data_lag_trading_days": 28,
-    "current_price_asof_kst": "2026-10-22T23:30:52+09:00",
+    "data_lag_trading_days": 27,
+    "current_price_asof_kst": "2026-10-23T20:58:33+09:00",
     "newer_current_price_over_older_analysis": true,
     "analysis_policy": "May describe as latest official only when safe_to_analyze_as_latest=true. When false, keep the table available only as the last confirmed reference, show the stale warning, and do not present score/buy/target ranges as current."
   },
@@ -3679,9 +3679,9 @@
     "version": "2026-07-14-v7.8-price-range-position",
     "status": "PASS",
     "files_checked": 13,
-    "eligible_rows": 218,
-    "below_low_rows": 0,
-    "above_high_rows": 4,
+    "eligible_rows": 219,
+    "below_low_rows": 2,
+    "above_high_rows": 0,
     "error_count": 0
   }
 }

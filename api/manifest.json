@@ -1,8 +1,8 @@
 {
   "schema_version": "4.2",
-  "build_id": "20261201T215614+0900-7b691fd678",
-  "generated_at_kst": "2026-12-01T21:56:14+09:00",
-  "source_commit_sha": "7b691fd67865cedd6cec294e425e1225742c7598",
+  "build_id": "20261201T220130+0900-a18c0d4ef0",
+  "generated_at_kst": "2026-12-01T22:01:30+09:00",
+  "source_commit_sha": "a18c0d4ef029ab20df682d1adc67d6dd9de2c5a9",
   "status": "READY",
   "api_sync_ok": true,
   "safe_to_analyze_as_latest": true,
@@ -3518,7 +3518,7 @@
     "source": "KRX_KIND_LISTED_COMPANY",
     "source_url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download&searchType=13",
     "generated_at_kst": "2026-12-01T21:56:15+09:00",
-    "cache_mode": "LIVE_REFRESH",
+    "cache_mode": "STALE_CACHE_FALLBACK",
     "regular_session_minutes": 390,
     "column_label": "평균거래량·분당거래금",
     "entries": [
@@ -3528,7 +3528,7 @@
         "row_count": 30,
         "sector_theme_matched": 30,
         "sector_theme_coverage_pct": 100.0,
-        "payload_size_bytes": 66556
+        "payload_size_bytes": 66564
       },
       {
         "table_id": "kosdaq_watchlist",
@@ -3536,7 +3536,7 @@
         "row_count": 10,
         "sector_theme_matched": 10,
         "sector_theme_coverage_pct": 100.0,
-        "payload_size_bytes": 31029
+        "payload_size_bytes": 31037
       }
     ]
   },
@@ -3553,7 +3553,7 @@
         "row_count": 30,
         "recommendation_display_changes": 0,
         "normalized_keyword_rows": 29,
-        "payload_size_bytes": 69987,
+        "payload_size_bytes": 69995,
         "payload_size_limit_bytes": 90000
       },
       {
@@ -3562,7 +3562,7 @@
         "row_count": 10,
         "recommendation_display_changes": 0,
         "normalized_keyword_rows": 9,
-        "payload_size_bytes": 32878,
+        "payload_size_bytes": 32886,
         "payload_size_limit_bytes": 50000
       },
       {
@@ -3630,7 +3630,7 @@
   },
   "runtime_freshness_gate": {
     "version": "2026-07-14-v7.7-runtime-freshness-gate",
-    "evaluated_at_kst": "2026-12-01T21:56:14+09:00",
+    "evaluated_at_kst": "2026-12-01T22:01:30+09:00",
     "publication_cutoff_kst": "08:30",
     "expected_official_trading_date": "2026-11-30",
     "kospi_actual_date": "2026-11-30",

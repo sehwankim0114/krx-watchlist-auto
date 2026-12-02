@@ -1,10 +1,6 @@
 script=collect_universe.py v4.6.2_market_metric_20_session_elasticity_v6
-started_at=2026-12-01T20:43:38
-collection_period=2026-03-24~2026-12-01
-KRX_RETRY market=KOSPI_stock date=20260324 attempt=1/4 status=200 keys=['OutBlock_1'] rows=951 result=SUCCESS
-OPENAPI KOSPI 20260324: rows=926
-KRX_RETRY market=KOSDAQ_stock date=20260324 attempt=1/4 status=200 keys=['OutBlock_1'] rows=1818 result=SUCCESS
-OPENAPI KOSDAQ 20260324: rows=1783
+started_at=2026-12-02T12:21:43
+collection_period=2026-03-25~2026-12-02
 KRX_RETRY market=KOSPI_stock date=20260325 attempt=1/4 status=200 keys=['OutBlock_1'] rows=951 result=SUCCESS
 OPENAPI KOSPI 20260325: rows=926
 KRX_RETRY market=KOSDAQ_stock date=20260325 attempt=1/4 status=200 keys=['OutBlock_1'] rows=1819 result=SUCCESS
@@ -861,38 +857,43 @@ KRX_RETRY market=KOSPI_stock date=20261130 attempt=1/4 status=200 keys=['OutBloc
 OPENAPI KOSPI 20261130: rows=908
 KRX_RETRY market=KOSDAQ_stock date=20261130 attempt=1/4 status=200 keys=['OutBlock_1'] rows=1837 result=SUCCESS
 OPENAPI KOSDAQ 20261130: rows=1767
-KRX_RETRY market=KOSPI_stock date=20261201 attempt=1/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-KRX_RETRY_WAIT market=KOSPI_stock date=20261201 attempt=2 seconds=1
-KRX_RETRY market=KOSPI_stock date=20261201 attempt=2/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-KRX_RETRY_WAIT market=KOSPI_stock date=20261201 attempt=3 seconds=3
-KRX_RETRY market=KOSPI_stock date=20261201 attempt=3/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-KRX_RETRY_WAIT market=KOSPI_stock date=20261201 attempt=4 seconds=7
-KRX_RETRY market=KOSPI_stock date=20261201 attempt=4/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-OPENAPI_EMPTY_AFTER_RETRY market=KOSPI_stock date=20261201 attempts=4
-OPENAPI KOSPI 20261201: empty after normalize
-KRX_RETRY market=KOSDAQ_stock date=20261201 attempt=1/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-KRX_RETRY_WAIT market=KOSDAQ_stock date=20261201 attempt=2 seconds=1
-KRX_RETRY market=KOSDAQ_stock date=20261201 attempt=2/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-KRX_RETRY_WAIT market=KOSDAQ_stock date=20261201 attempt=3 seconds=3
-KRX_RETRY market=KOSDAQ_stock date=20261201 attempt=3/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-KRX_RETRY_WAIT market=KOSDAQ_stock date=20261201 attempt=4 seconds=7
-KRX_RETRY market=KOSDAQ_stock date=20261201 attempt=4/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
-OPENAPI_EMPTY_AFTER_RETRY market=KOSDAQ_stock date=20261201 attempts=4
-OPENAPI KOSDAQ 20261201: empty after normalize
-HISTORY_COMBINE: fresh=457255, existing=175385, combined=384182
-raw_history=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/universe_raw_history_latest.csv, rows=384182
-SUMMARY KOSPI: input rows=131135
-SUMMARY KOSPI: 3m rows=56596, tickers=916
+KRX_RETRY market=KOSPI_stock date=20261201 attempt=1/4 status=200 keys=['OutBlock_1'] rows=935 result=SUCCESS
+OPENAPI KOSPI 20261201: rows=908
+KRX_RETRY market=KOSDAQ_stock date=20261201 attempt=1/4 status=200 keys=['OutBlock_1'] rows=1836 result=SUCCESS
+OPENAPI KOSDAQ 20261201: rows=1766
+KRX_RETRY market=KOSPI_stock date=20261202 attempt=1/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+KRX_RETRY_WAIT market=KOSPI_stock date=20261202 attempt=2 seconds=1
+KRX_RETRY market=KOSPI_stock date=20261202 attempt=2/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+KRX_RETRY_WAIT market=KOSPI_stock date=20261202 attempt=3 seconds=3
+KRX_RETRY market=KOSPI_stock date=20261202 attempt=3/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+KRX_RETRY_WAIT market=KOSPI_stock date=20261202 attempt=4 seconds=7
+KRX_RETRY market=KOSPI_stock date=20261202 attempt=4/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+OPENAPI_EMPTY_AFTER_RETRY market=KOSPI_stock date=20261202 attempts=4
+OPENAPI KOSPI 20261202: empty after normalize
+KRX_RETRY market=KOSDAQ_stock date=20261202 attempt=1/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+KRX_RETRY_WAIT market=KOSDAQ_stock date=20261202 attempt=2 seconds=1
+KRX_RETRY market=KOSDAQ_stock date=20261202 attempt=2/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+KRX_RETRY_WAIT market=KOSDAQ_stock date=20261202 attempt=3 seconds=3
+KRX_RETRY market=KOSDAQ_stock date=20261202 attempt=3/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+KRX_RETRY_WAIT market=KOSDAQ_stock date=20261202 attempt=4 seconds=7
+KRX_RETRY market=KOSDAQ_stock date=20261202 attempt=4/4 status=200 keys=['OutBlock_1'] rows=0 body={"OutBlock_1":[]} result=EMPTY_RETRY
+OPENAPI_EMPTY_AFTER_RETRY market=KOSDAQ_stock date=20261202 attempts=4
+OPENAPI KOSDAQ 20261202: empty after normalize
+HISTORY_COMBINE: fresh=457220, existing=173871, combined=384153
+raw_history=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/universe_raw_history_latest.csv, rows=384153
+SUMMARY KOSPI: input rows=131119
+SUMMARY KOSPI: 3m rows=56588, tickers=916
 SUMMARY KOSPI: output rows=916
-SUMMARY KOSDAQ: input rows=253047
-SUMMARY KOSDAQ: 3m rows=109429, tickers=1786
-SUMMARY KOSDAQ: output rows=1786
-actual_data_last_date=2026-11-30
+SUMMARY KOSDAQ: input rows=253034
+SUMMARY KOSDAQ: 3m rows=109425, tickers=1785
+SUMMARY KOSDAQ: output rows=1785
+actual_data_last_date=2026-12-01
 KOSPI_summary=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/kospi_universe_summary_latest.csv, rows=916
-KOSDAQ_summary=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/kosdaq_universe_summary_latest.csv, rows=1786
-KOSPI_GAINERS_FILTER: before=781, after_valid=183
+KOSDAQ_summary=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/kosdaq_universe_summary_latest.csv, rows=1785
+KOSPI_GAINERS_ANOMALY_EXCLUDED: rows=1, examples=유니온머티리얼
+KOSPI_GAINERS_FILTER: before=780, after_valid=149
 KOSPI_GAINERS: rows=20
-KOSPI_CANDIDATES: after exclusion rows=781
+KOSPI_CANDIDATES: after exclusion rows=780
 KOSPI_CANDIDATES: candidates=30, recommend=7
 kospi_gainers_1m=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/kospi_gainers_1m_latest.csv, rows=20
 kospi_candidates_30=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/kospi_candidates_30_latest.csv, rows=30
@@ -902,29 +903,29 @@ KOSDAQ_CANDIDATES: candidates=10, recommend=5
 kosdaq_candidates_10=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/kosdaq_candidates_10_latest.csv, rows=10
 kosdaq_recommend_5=/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/kosdaq_recommend_5_latest.csv, rows=5
 market_index_summary=kept_existing:/home/runner/work/krx-watchlist-auto/krx-watchlist-auto/latest/market_index_summary_latest.csv
-finished_at=2026-12-01T21:07:17
+finished_at=2026-12-02T12:43:35
 
 ----- KRX_OFFICIAL_FRESHNESS_STATUS -----
 stage=after_collect
 script=run_universe_latest.py v1.5_one_month_runtime_hook
-run_at_kst=2026-12-01T21:07:17+09:00
+run_at_kst=2026-12-02T12:43:35+09:00
 run_mode=official
 final_run_mode=official
-expected_official_trading_date=2026-11-30
+expected_official_trading_date=2026-12-01
 status=FRESH
 official_status=FRESH
 fresh=True
 official_fresh=True
 display_label=최신 공식판
 warning=
-kospi_actual_date=2026-11-30
-kosdaq_actual_date=2026-11-30
-actual_min_date=2026-11-30
-actual_max_date=2026-11-30
-basis_date_for_display=2026-11-30
+kospi_actual_date=2026-12-01
+kosdaq_actual_date=2026-12-01
+actual_min_date=2026-12-01
+actual_max_date=2026-12-01
+basis_date_for_display=2026-12-01
 same_market_date=True
 kospi_summary_rows=916
-kosdaq_summary_rows=1786
+kosdaq_summary_rows=1785
 holiday_file=config/krx_market_holidays.json
 holiday_file_exists=True
 official_publication_cutoff_kst=08:30

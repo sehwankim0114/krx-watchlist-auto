@@ -1,111 +1,118 @@
 {
   "version": "2026-10-18-v8.8-current-universe-official-da-supply-overlay-audit",
-  "generated_at_kst": "2026-12-02T01:40:33+09:00",
+  "generated_at_kst": "2026-12-02T15:01:32+09:00",
   "status": "AUDIT_ONLY_NOT_FOR_GPT_DISPLAY",
-  "source_build_id": "20261202T013927+0900-aac2bdedaf",
+  "source_build_id": "20261202T145617+0900-1aa51b1e8c",
   "source_rules_sha256": "f96806bab26cedffa87a5749ebef0c04548871f8f28a22bac77a7e0b280f3fdf",
-  "basis_date": "2026-11-30",
+  "basis_date": "2026-12-01",
   "policy_version": "2026-09-13-v8.8.0-explicit-100-point-scoring-contract",
   "scorer_version": "2026-09-13-v8.8.2-investment-score-dry-run-gate-reconciliation",
-  "production_unique_tickers": 50,
+  "production_unique_tickers": 52,
   "ready_count": 0,
-  "limited_count": 50,
+  "limited_count": 52,
   "ready_pct": 0.0,
   "current_valuation_ready_count_among_scorer_ready": 0,
   "current_price_input_ready_count": 0,
   "current_price_and_ocf_period_ready_count": 0,
   "ocf_required_annual_report_year": "2025",
-  "ocf_annual_period_mismatch_count": 6,
+  "ocf_annual_period_mismatch_count": 1,
   "ocf_annual_period_mismatch_tickers": [
-    "000080",
-    "004370",
-    "007070",
-    "090435",
-    "271560",
-    "280360"
+    "227840"
   ],
   "current_price_input_ready_pct": 0.0,
   "top_missing_reasons": [
     [
       "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-      50
+      52
     ],
     [
       "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
-      25
-    ],
-    [
-      "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
       21
     ],
     [
-      "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
+      "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
       19
+    ],
+    [
+      "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
+      15
     ],
     [
       "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-      19
+      15
     ],
     [
       "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
-      15
+      11
     ],
     [
       "순이익 흐름:MISSING_EARNINGS_TREND",
-      15
+      11
     ],
     [
       "영업이익률:MISSING_MARGIN",
-      15
+      11
     ],
     [
       "ROE:MISSING_ROE",
-      15
-    ],
-    [
-      "부채비율:MISSING_DEBT_RATIO",
-      15
+      11
     ],
     [
       "PER:MISSING_PER",
-      15
+      11
     ],
     [
       "PBR:MISSING_PBR_OR_ROE",
-      15
-    ],
-    [
-      "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
-      15
-    ],
-    [
-      "PSR 또는 대체 가치지표:MISSING_PSR_INPUT",
-      15
+      11
     ],
     [
       "최근 3년 영업이익 성장률:MISSING_3Y_OP",
-      15
+      11
     ],
     [
       "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-      15
+      11
+    ],
+    [
+      "부채비율:MISSING_DEBT_RATIO",
+      10
+    ],
+    [
+      "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
+      10
+    ],
+    [
+      "PSR 또는 대체 가치지표:MISSING_PSR_INPUT",
+      10
     ],
     [
       "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-      15
+      10
+    ],
+    [
+      "하루평균 절대등락률:MISSING_ELASTICITY",
+      10
     ],
     [
       "수급·공시부담:SUPPLY_LIMITED_NO_POSITIVE_EVIDENCE",
-      3
+      6
     ],
     [
       "EV/EBITDA:EV_EBITDA_INPUT:EMPTY_AS_ZERO:NO_EXACT_CANDIDATE",
-      3
+      6
+    ],
+    [
+      "기간 저가·고가 대비 현재위치:MISSING_POSITION",
+      1
+    ],
+    [
+      "과열·급락 위험:MISSING_RISK_INPUT",
+      1
     ]
   ],
   "current_blocker_inventory_path": "latest/investment_score_current_blockers_latest.json",
   "da_recovery_lane_counts": {
-    "RAW_SOURCE_UNAVAILABLE": 39
+    "RAW_SOURCE_UNAVAILABLE": 35
   },
   "da_validated_shadow_tickers": [],
   "da_validated_shadow_count": 0,
@@ -116,10 +123,8 @@
   "da_source_year": "2025",
   "da_source_only_overlay": true,
   "supply_180d_audit_current": true,
-  "supply_validated_shadow_tickers": [
-    "011200"
-  ],
-  "supply_validated_shadow_count": 1,
+  "supply_validated_shadow_tickers": [],
+  "supply_validated_shadow_count": 0,
   "supply_newly_ready_tickers": [],
   "supply_newly_ready_count": 0,
   "supply_source_only_overlay": true,
@@ -130,12 +135,13 @@
     "mean": null,
     "max": null
   },
-  "price_elasticity_source_basis_date": "2026-11-30",
-  "price_elasticity_source_ready_tickers": 50,
-  "price_elasticity_source_limited_tickers": 0,
+  "price_elasticity_source_basis_date": "2026-12-01",
+  "price_elasticity_source_ready_tickers": 42,
+  "price_elasticity_source_limited_tickers": 10,
   "price_elasticity_basis_matches_current": true,
   "promotion_blockers": [
     "LIMITED_SCORE_COMPONENTS_REMAIN",
+    "PRICE_ELASTICITY_SOURCE_PARTIAL",
     "OCF_ANNUAL_REPORT_YEAR_MISMATCH",
     "PRODUCTION_SCORE_ADOPTION_AND_GPT_E2E_NOT_DONE"
   ],

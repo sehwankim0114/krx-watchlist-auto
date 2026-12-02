@@ -1,11 +1,11 @@
 {
   "schema_version": "4.2",
-  "build_id": "20261202T145617+0900-1aa51b1e8c",
+  "build_id": "20261202T155238+0900-fbc27c63f1",
   "script": "build_api_json.py v5.3_sector_rs_v870_hook",
   "table_id": "kospi_short_term_candidates_30",
   "display_name": "단상표 후보 30",
-  "generated_at_kst": "2026-12-02T14:56:17+09:00",
-  "source_commit_sha": "1aa51b1e8c2dff9307002c7b4c9708633c029c09",
+  "generated_at_kst": "2026-12-02T15:52:38+09:00",
+  "source_commit_sha": "fbc27c63f16842b13f2d8bd9b33b1547ba968c7f",
   "required": false,
   "default_output": true,
   "explicit_request_only": false,
@@ -164,12 +164,12 @@
     "source_warning": "",
     "kospi_summary_rows": 916,
     "kosdaq_summary_rows": 1785,
-    "runtime_freshness_evaluated_at_kst": "2026-12-02T15:02:44+09:00",
+    "runtime_freshness_evaluated_at_kst": "2026-12-02T15:52:38+09:00",
     "runtime_freshness_gate_version": "2026-07-14-v7.7-runtime-freshness-gate",
     "data_lag_trading_days": 0
   },
   "current_price_basis": {
-    "current_price_asof_kst": "2026-12-02T12:57:52+09:00",
+    "current_price_asof_kst": "2026-12-02T15:51:48+09:00",
     "current_price_basis_status": "OK",
     "aux_price_count": 98,
     "current_basis_ok_files": 4,
@@ -2836,7 +2836,7 @@
   ],
   "runtime_freshness_gate": {
     "version": "2026-07-14-v7.7-runtime-freshness-gate",
-    "evaluated_at_kst": "2026-12-02T15:02:44+09:00",
+    "evaluated_at_kst": "2026-12-02T15:52:38+09:00",
     "publication_cutoff_kst": "08:30",
     "expected_official_trading_date": "2026-12-01",
     "kospi_actual_date": "2026-12-01",
@@ -2849,7 +2849,7 @@
     "display_label": "최신 공식자료 기준",
     "stale_reasons": [],
     "data_lag_trading_days": 0,
-    "current_price_asof_kst": "2026-12-02T12:57:52+09:00",
+    "current_price_asof_kst": "2026-12-02T15:51:48+09:00",
     "newer_current_price_over_older_analysis": false,
     "analysis_policy": "May describe as latest official only when safe_to_analyze_as_latest=true. When false, keep the table available only as the last confirmed reference, show the stale warning, and do not present score/buy/target ranges as current."
   },

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "checker_version": "2026-10-17-v8.7-production-worker-health",
-  "generated_at_kst": "2026-12-04T02:29:46+09:00",
+  "generated_at_kst": "2026-12-04T07:11:20+09:00",
   "status": "PASS",
   "critical_count": 0,
   "warning_count": 0,
   "context": {
-    "build_id": "20261203T203021+0900-2d1108d3b4",
+    "build_id": "20261204T070543+0900-791cae0f44",
     "rules_version": "2026-07-14-v8.0-request-time-position-alignment",
     "rules_sha256": "f96806bab26cedffa87a5749ebef0c04548871f8f28a22bac77a7e0b280f3fdf",
-    "source_commit_sha": "2d1108d3b4e8b7570d09585153e3918f0a8882b5",
+    "source_commit_sha": "791cae0f44aa572a9c1aab76499993e023e937f8",
     "payload_limits_bytes": {
       "kospi_watchlist": 90000,
       "kosdaq_watchlist": 50000,
@@ -359,7 +359,7 @@
       "severity": "ERROR",
       "message": "us_watchlist 응답 크기가 시장별 안전 범위입니다.",
       "details": {
-        "bytes": 103974,
+        "bytes": 104016,
         "limit": 110000,
         "market": "US"
       }

@@ -1,114 +1,135 @@
 {
   "version": "2026-10-18-v8.8-current-universe-official-da-supply-overlay-audit",
-  "generated_at_kst": "2026-12-03T07:06:35+09:00",
+  "generated_at_kst": "2026-12-03T17:44:22+09:00",
   "status": "AUDIT_ONLY_NOT_FOR_GPT_DISPLAY",
-  "source_build_id": "20261203T070226+0900-7adc6620fe",
+  "source_build_id": "20261203T173913+0900-9afd48f7bd",
   "source_rules_sha256": "f96806bab26cedffa87a5749ebef0c04548871f8f28a22bac77a7e0b280f3fdf",
-  "basis_date": "2026-12-01",
+  "basis_date": "2026-12-02",
   "policy_version": "2026-09-13-v8.8.0-explicit-100-point-scoring-contract",
   "scorer_version": "2026-09-13-v8.8.2-investment-score-dry-run-gate-reconciliation",
-  "production_unique_tickers": 52,
+  "production_unique_tickers": 84,
   "ready_count": 0,
-  "limited_count": 52,
+  "limited_count": 84,
   "ready_pct": 0.0,
   "current_valuation_ready_count_among_scorer_ready": 0,
   "current_price_input_ready_count": 0,
   "current_price_and_ocf_period_ready_count": 0,
   "ocf_required_annual_report_year": "2025",
-  "ocf_annual_period_mismatch_count": 1,
+  "ocf_annual_period_mismatch_count": 10,
   "ocf_annual_period_mismatch_tickers": [
-    "227840"
+    "000105",
+    "000490",
+    "001680",
+    "014830",
+    "018880",
+    "034230",
+    "039490",
+    "072130",
+    "139480",
+    "285130"
   ],
   "current_price_input_ready_pct": 0.0,
   "top_missing_reasons": [
     [
       "최근 분기 실적 가속·둔화:MISSING_ACCEL_INPUT",
-      52
-    ],
-    [
-      "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
-      21
-    ],
-    [
-      "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
-      19
+      84
     ],
     [
       "매출 성장과 안정성:MISSING_REVENUE_GROWTH_INPUT",
-      15
+      54
+    ],
+    [
+      "영업현금흐름:MISSING_OCF_MARGIN_INPUT",
+      54
     ],
     [
       "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
-      15
+      52
     ],
     [
-      "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
-      11
-    ],
-    [
-      "순이익 흐름:MISSING_EARNINGS_TREND",
-      11
-    ],
-    [
-      "영업이익률:MISSING_MARGIN",
-      11
-    ],
-    [
-      "ROE:MISSING_ROE",
-      11
-    ],
-    [
-      "PER:MISSING_PER",
-      11
-    ],
-    [
-      "PBR:MISSING_PBR_OR_ROE",
-      11
+      "하루평균 절대등락률:MISSING_ELASTICITY",
+      49
     ],
     [
       "최근 3년 영업이익 성장률:MISSING_3Y_OP",
-      11
-    ],
-    [
-      "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
-      11
-    ],
-    [
-      "부채비율:MISSING_DEBT_RATIO",
-      10
-    ],
-    [
-      "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
-      10
+      46
     ],
     [
       "PSR 또는 대체 가치지표:MISSING_PSR_INPUT",
-      10
+      45
+    ],
+    [
+      "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
+      44
+    ],
+    [
+      "순이익 흐름:MISSING_EARNINGS_TREND",
+      44
+    ],
+    [
+      "영업이익률:MISSING_MARGIN",
+      44
+    ],
+    [
+      "ROE:MISSING_ROE",
+      44
+    ],
+    [
+      "PER:MISSING_PER",
+      44
+    ],
+    [
+      "PBR:MISSING_PBR_OR_ROE",
+      44
+    ],
+    [
+      "흑자 지속성과 이익 안정성:MISSING_EARNINGS_TREND",
+      44
+    ],
+    [
+      "EV/EBITDA:EV_EBITDA_INPUT:NO_EXACT_CANDIDATE:NO_EXACT_CANDIDATE",
+      43
     ],
     [
       "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
-      10
+      43
+    ],
+    [
+      "부채비율:MISSING_DEBT_RATIO",
+      42
     ],
     [
       "수급·공시부담:SUPPLY_LIMITED_NO_POSITIVE_EVIDENCE",
-      6
+      17
+    ],
+    [
+      "EV/EBITDA:EV_EBITDA_INPUT:OK:NO_EXACT_CANDIDATE",
+      17
     ],
     [
       "EV/EBITDA:EV_EBITDA_INPUT:EMPTY_AS_ZERO:NO_EXACT_CANDIDATE",
-      6
+      4
+    ],
+    [
+      "과열·급락 위험:MISSING_RISK_INPUT",
+      3
+    ],
+    [
+      "순현금·기업가치 상태:NETCASH_INPUT:OK",
+      2
     ],
     [
       "기간 저가·고가 대비 현재위치:MISSING_POSITION",
       1
     ],
     [
-      "과열·급락 위험:MISSING_RISK_INPUT",
+      "EV/EBITDA:EV_EBITDA_INPUT:OK:OK",
       1
     ]
   ],
   "current_blocker_inventory_path": "latest/investment_score_current_blockers_latest.json",
   "da_recovery_lane_counts": {
-    "RAW_SOURCE_UNAVAILABLE": 35
+    "RAW_SOURCE_UNAVAILABLE": 64
   },
   "da_validated_shadow_tickers": [],
   "da_validated_shadow_count": 0,
@@ -119,8 +140,14 @@
   "da_source_year": "2025",
   "da_source_only_overlay": true,
   "supply_180d_audit_current": true,
-  "supply_validated_shadow_tickers": [],
-  "supply_validated_shadow_count": 0,
+  "supply_validated_shadow_tickers": [
+    "001500",
+    "018880",
+    "316140",
+    "338100",
+    "475560"
+  ],
+  "supply_validated_shadow_count": 5,
   "supply_newly_ready_tickers": [],
   "supply_newly_ready_count": 0,
   "supply_source_only_overlay": true,
@@ -134,9 +161,10 @@
   "price_elasticity_source_basis_date": "2026-12-01",
   "price_elasticity_source_ready_tickers": 52,
   "price_elasticity_source_limited_tickers": 0,
-  "price_elasticity_basis_matches_current": true,
+  "price_elasticity_basis_matches_current": false,
   "promotion_blockers": [
     "LIMITED_SCORE_COMPONENTS_REMAIN",
+    "PRICE_ELASTICITY_BASIS_STALE",
     "OCF_ANNUAL_REPORT_YEAR_MISMATCH",
     "PRODUCTION_SCORE_ADOPTION_AND_GPT_E2E_NOT_DONE"
   ],

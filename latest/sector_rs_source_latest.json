@@ -1,26 +1,26 @@
 {
   "version": "2026-09-12-v8.7.0-official-krx-sector-rs",
-  "generated_at_kst": "2026-12-03T07:03:12+09:00",
-  "basis_date": "2026-12-01",
-  "unique_ticker_count": 52,
-  "classifiable_ticker_count": 52,
+  "generated_at_kst": "2026-12-03T17:40:29+09:00",
+  "basis_date": "2026-12-02",
+  "unique_ticker_count": 84,
+  "classifiable_ticker_count": 84,
   "unclassified_ticker_count": 0,
   "unclassified_tickers": [],
-  "table_row_count": 54,
-  "compact_row_count": 54,
-  "rs_values_ready": 104,
-  "rs_values_expected": 104,
+  "table_row_count": 88,
+  "compact_row_count": 88,
+  "rs_values_ready": 168,
+  "rs_values_expected": 168,
   "mapping": [
     {
-      "ticker": "000080",
-      "name": "하이트진로",
-      "benchmark_ticker": "1005",
-      "benchmark_name": "음식료·담배",
+      "ticker": "000050",
+      "name": "경방",
+      "benchmark_ticker": "1016",
+      "benchmark_name": "유통",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 3.7376,
-        "3": 10.6351
+        "1": 8.2485,
+        "3": 12.6058
       },
       "rs_sector_status": "READY"
     },
@@ -32,8 +32,60 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 3.3928,
-        "3": 0.086
+        "1": 1.664,
+        "3": -1.0986
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "000105",
+      "name": "유한양행우",
+      "benchmark_ticker": "1009",
+      "benchmark_name": "제약",
+      "selection_mode": "PREFERRED_INHERIT_DIRECT_NARROW",
+      "common_ticker": "000100",
+      "rs_sector_pp": {
+        "1": -0.0373,
+        "3": -1.5837
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "000215",
+      "name": "DL우",
+      "benchmark_ticker": "1008",
+      "benchmark_name": "화학",
+      "selection_mode": "PREFERRED_INHERIT_DIRECT_NARROW",
+      "common_ticker": "000210",
+      "rs_sector_pp": {
+        "1": 6.1808,
+        "3": 2.4051
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "000225",
+      "name": "유유제약1우",
+      "benchmark_ticker": "1009",
+      "benchmark_name": "제약",
+      "selection_mode": "PREFERRED_INHERIT_DIRECT_NARROW",
+      "common_ticker": "000220",
+      "rs_sector_pp": {
+        "1": 1.8045,
+        "3": -4.8563
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "000227",
+      "name": "유유제약2우B",
+      "benchmark_ticker": "1009",
+      "benchmark_name": "제약",
+      "selection_mode": "PREFERRED_INHERIT_DIRECT_NARROW",
+      "common_ticker": "000220",
+      "rs_sector_pp": {
+        "1": -16.3602,
+        "3": -3.1901
       },
       "rs_sector_status": "READY"
     },
@@ -45,8 +97,73 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 7.0044,
-        "3": 6.4852
+        "1": 6.934,
+        "3": 6.6588
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "000490",
+      "name": "대동",
+      "benchmark_ticker": "1012",
+      "benchmark_name": "기계·장비",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -26.6043,
+        "3": -15.2415
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "001040",
+      "name": "CJ",
+      "benchmark_ticker": "1021",
+      "benchmark_name": "금융",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 14.0984,
+        "3": 11.3804
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "001500",
+      "name": "현대차증권",
+      "benchmark_ticker": "1024",
+      "benchmark_name": "증권",
+      "selection_mode": "DIRECT_CHILD_OVER_FINANCE",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 0.3514,
+        "3": 7.9078
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "001680",
+      "name": "대상",
+      "benchmark_ticker": "1005",
+      "benchmark_name": "음식료·담배",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -1.1013,
+        "3": -5.7262
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "001940",
+      "name": "KISCO홀딩스",
+      "benchmark_ticker": "1011",
+      "benchmark_name": "금속",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 2.5933,
+        "3": 26.4311
       },
       "rs_sector_status": "READY"
     },
@@ -58,8 +175,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -4.4028,
-        "3": 5.2688
+        "1": -6.8059,
+        "3": 4.6706
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "002450",
+      "name": "삼익악기",
+      "benchmark_ticker": "1027",
+      "benchmark_name": "제조",
+      "selection_mode": "DIRECT_MANUFACTURING_FALLBACK_NO_NARROWER",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 9.8293,
+        "3": 8.9313
       },
       "rs_sector_status": "READY"
     },
@@ -71,8 +201,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 14.3354,
-        "3": -4.6024
+        "1": 13.0176,
+        "3": -5.2406
       },
       "rs_sector_status": "READY"
     },
@@ -84,8 +214,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 8.1883,
-        "3": 4.2003
+        "1": 6.3663,
+        "3": -1.4337
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "003580",
+      "name": "HLB글로벌",
+      "benchmark_ticker": "1016",
+      "benchmark_name": "유통",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -27.0069,
+        "3": -5.9859
       },
       "rs_sector_status": "READY"
     },
@@ -97,21 +240,47 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 24.4493,
-        "3": 22.8377
+        "1": 22.2069,
+        "3": 25.832
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "004080",
-      "name": "신흥",
-      "benchmark_ticker": "1016",
-      "benchmark_name": "유통",
+      "ticker": "003680",
+      "name": "한성기업",
+      "benchmark_ticker": "1005",
+      "benchmark_name": "음식료·담배",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 5.6682,
-        "3": 21.8445
+        "1": 4.0966,
+        "3": -13.2975
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "003920",
+      "name": "남양유업",
+      "benchmark_ticker": "1005",
+      "benchmark_name": "음식료·담배",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 6.9015,
+        "3": 3.6396
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "004410",
+      "name": "서울식품",
+      "benchmark_ticker": "1005",
+      "benchmark_name": "음식료·담배",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 10.048,
+        "3": 14.3795
       },
       "rs_sector_status": "READY"
     },
@@ -123,8 +292,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 39.9636,
-        "3": 39.606
+        "1": 33.9383,
+        "3": 36.7885
       },
       "rs_sector_status": "READY"
     },
@@ -136,8 +305,21 @@
       "selection_mode": "PREFERRED_INHERIT_DIRECT_NARROW",
       "common_ticker": "004540",
       "rs_sector_pp": {
-        "1": 183.308,
-        "3": 33.1577
+        "1": 163.9074,
+        "3": 26.3696
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "004830",
+      "name": "덕성",
+      "benchmark_ticker": "1008",
+      "benchmark_name": "화학",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 30.651,
+        "3": 30.8333
       },
       "rs_sector_status": "READY"
     },
@@ -149,21 +331,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 1.4306,
-        "3": 1.1691
-      },
-      "rs_sector_status": "READY"
-    },
-    {
-      "ticker": "005745",
-      "name": "크라운해태홀딩스우",
-      "benchmark_ticker": "1021",
-      "benchmark_name": "금융",
-      "selection_mode": "PREFERRED_INHERIT_DIRECT_NARROW",
-      "common_ticker": "005740",
-      "rs_sector_pp": {
-        "1": 4.2616,
-        "3": 3.9483
+        "1": -0.3821,
+        "3": 0.0744
       },
       "rs_sector_status": "READY"
     },
@@ -175,21 +344,21 @@
       "selection_mode": "DIRECT_CHILD_OVER_FINANCE",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -0.0239,
-        "3": 11.2541
+        "1": -1.2803,
+        "3": 8.3985
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "006360",
-      "name": "GS건설",
-      "benchmark_ticker": "1018",
-      "benchmark_name": "건설",
+      "ticker": "006280",
+      "name": "녹십자",
+      "benchmark_ticker": "1009",
+      "benchmark_name": "제약",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 11.2775,
-        "3": 16.7746
+        "1": -9.2772,
+        "3": -0.3904
       },
       "rs_sector_status": "READY"
     },
@@ -201,8 +370,34 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 0.6778,
-        "3": 1.1368
+        "1": -2.3795,
+        "3": -3.557
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "008770",
+      "name": "호텔신라",
+      "benchmark_ticker": "1016",
+      "benchmark_name": "유통",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 8.8553,
+        "3": 4.218
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "008775",
+      "name": "호텔신라우",
+      "benchmark_ticker": "1016",
+      "benchmark_name": "유통",
+      "selection_mode": "PREFERRED_INHERIT_DIRECT_NARROW",
+      "common_ticker": "008770",
+      "rs_sector_pp": {
+        "1": 6.852,
+        "3": 9.7819
       },
       "rs_sector_status": "READY"
     },
@@ -214,8 +409,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 5.0646,
-        "3": 9.0128
+        "1": 2.9988,
+        "3": 3.4899
       },
       "rs_sector_status": "READY"
     },
@@ -227,8 +422,34 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 6.0963,
-        "3": -11.3642
+        "1": 7.1041,
+        "3": -6.8706
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "010100",
+      "name": "한국무브넥스",
+      "benchmark_ticker": "1015",
+      "benchmark_name": "운송장비·부품",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 8.1864,
+        "3": 19.0797
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "011170",
+      "name": "롯데케미칼",
+      "benchmark_ticker": "1008",
+      "benchmark_name": "화학",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 0.4612,
+        "3": -3.2878
       },
       "rs_sector_status": "READY"
     },
@@ -240,8 +461,47 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -3.0223,
-        "3": -3.6206
+        "1": -1.7594,
+        "3": -4.4752
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "013520",
+      "name": "화승코퍼레이션",
+      "benchmark_ticker": "1015",
+      "benchmark_name": "운송장비·부품",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -15.549,
+        "3": -1.8634
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "013570",
+      "name": "디와이",
+      "benchmark_ticker": "1021",
+      "benchmark_name": "금융",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 2.9454,
+        "3": 4.4272
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "014830",
+      "name": "유니드",
+      "benchmark_ticker": "1008",
+      "benchmark_name": "화학",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 5.3179,
+        "3": -0.0043
       },
       "rs_sector_status": "READY"
     },
@@ -253,8 +513,21 @@
       "selection_mode": "DIRECT_CHILD_OVER_FINANCE",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -1.1489,
-        "3": 10.5351
+        "1": -2.0662,
+        "3": 9.7283
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "016380",
+      "name": "KG스틸",
+      "benchmark_ticker": "1011",
+      "benchmark_name": "금속",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -13.0094,
+        "3": 1.1584
       },
       "rs_sector_status": "READY"
     },
@@ -266,21 +539,34 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 0.1088,
-        "3": 1.6527
+        "1": 0.4803,
+        "3": 3.3324
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "026960",
-      "name": "동서",
-      "benchmark_ticker": "1016",
-      "benchmark_name": "유통",
+      "ticker": "018880",
+      "name": "한온시스템",
+      "benchmark_ticker": "1012",
+      "benchmark_name": "기계·장비",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -0.8474,
-        "3": 21.2247
+        "1": 11.0222,
+        "3": 34.5538
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "024070",
+      "name": "WISCOM",
+      "benchmark_ticker": "1008",
+      "benchmark_name": "화학",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 6.399,
+        "3": 5.9252
       },
       "rs_sector_status": "READY"
     },
@@ -292,34 +578,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -6.1224,
-        "3": 30.3938
+        "1": -4.8056,
+        "3": 36.2959
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "030200",
-      "name": "KT",
-      "benchmark_ticker": "1020",
-      "benchmark_name": "통신",
+      "ticker": "032350",
+      "name": "롯데관광개발",
+      "benchmark_ticker": "1026",
+      "benchmark_name": "일반서비스",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 1.5238,
-        "3": 2.8465
-      },
-      "rs_sector_status": "READY"
-    },
-    {
-      "ticker": "032640",
-      "name": "LG유플러스",
-      "benchmark_ticker": "1020",
-      "benchmark_name": "통신",
-      "selection_mode": "DIRECT_NARROW",
-      "common_ticker": null,
-      "rs_sector_pp": {
-        "1": 5.8235,
-        "3": 15.4041
+        "1": -21.8766,
+        "3": -39.9201
       },
       "rs_sector_status": "READY"
     },
@@ -331,8 +604,8 @@
       "selection_mode": "DIRECT_CHILD_OVER_FINANCE",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 5.4673,
-        "3": 3.158
+        "1": 6.1962,
+        "3": 5.211
       },
       "rs_sector_status": "READY"
     },
@@ -344,8 +617,34 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -7.1552,
-        "3": 6.2552
+        "1": -7.4299,
+        "3": 5.5505
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "034230",
+      "name": "파라다이스",
+      "benchmark_ticker": "1047",
+      "benchmark_name": "오락·문화",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -12.5646,
+        "3": -4.6135
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "034310",
+      "name": "NICE",
+      "benchmark_ticker": "1026",
+      "benchmark_name": "일반서비스",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -0.3416,
+        "3": -11.8781
       },
       "rs_sector_status": "READY"
     },
@@ -357,8 +656,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 6.6201,
-        "3": 8.8493
+        "1": 6.6398,
+        "3": 12.9551
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "035150",
+      "name": "백산",
+      "benchmark_ticker": "1008",
+      "benchmark_name": "화학",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -5.9211,
+        "3": 0.9194
       },
       "rs_sector_status": "READY"
     },
@@ -370,8 +682,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -8.9263,
-        "3": -9.3402
+        "1": -8.362,
+        "3": -9.85
       },
       "rs_sector_status": "READY"
     },
@@ -383,8 +695,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 1.6082,
-        "3": -0.9668
+        "1": 2.4388,
+        "3": -0.0553
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "039490",
+      "name": "키움증권",
+      "benchmark_ticker": "1024",
+      "benchmark_name": "증권",
+      "selection_mode": "DIRECT_CHILD_OVER_FINANCE",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 12.2851,
+        "3": 0.4894
       },
       "rs_sector_status": "READY"
     },
@@ -396,34 +721,47 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 13.1532,
-        "3": 16.398
+        "1": 14.2107,
+        "3": 16.5453
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "053210",
-      "name": "스카이라이프",
+      "ticker": "064400",
+      "name": "LG씨엔에스",
+      "benchmark_ticker": "1046",
+      "benchmark_name": "IT 서비스",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -6.5783,
+        "3": 11.7023
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "068290",
+      "name": "삼성출판사",
       "benchmark_ticker": "1047",
       "benchmark_name": "오락·문화",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -7.597,
-        "3": -7.5899
+        "1": -8.3206,
+        "3": -5.1372
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "069960",
-      "name": "현대백화점",
-      "benchmark_ticker": "1016",
-      "benchmark_name": "유통",
+      "ticker": "069620",
+      "name": "대웅제약",
+      "benchmark_ticker": "1009",
+      "benchmark_name": "제약",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 14.1635,
-        "3": 7.1687
+        "1": -12.4204,
+        "3": -24.5939
       },
       "rs_sector_status": "READY"
     },
@@ -435,21 +773,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 8.2644,
-        "3": -0.3341
+        "1": 5.2084,
+        "3": -3.3673
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "084870",
-      "name": "TBH글로벌",
-      "benchmark_ticker": "1006",
-      "benchmark_name": "섬유·의류",
+      "ticker": "072130",
+      "name": "유엔젤",
+      "benchmark_ticker": "1046",
+      "benchmark_name": "IT 서비스",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 6.3762,
-        "3": 7.061
+        "1": -8.2811,
+        "3": -5.1171
       },
       "rs_sector_status": "READY"
     },
@@ -461,34 +799,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 11.3114,
-        "3": 16.4741
+        "1": 14.3751,
+        "3": 19.4724
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "097950",
-      "name": "CJ제일제당",
-      "benchmark_ticker": "1005",
-      "benchmark_name": "음식료·담배",
-      "selection_mode": "DIRECT_NARROW",
-      "common_ticker": null,
-      "rs_sector_pp": {
-        "1": 8.8848,
-        "3": 8.3068
-      },
-      "rs_sector_status": "READY"
-    },
-    {
-      "ticker": "105560",
-      "name": "KB금융",
+      "ticker": "123890",
+      "name": "한국자산신탁",
       "benchmark_ticker": "1021",
       "benchmark_name": "금융",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -0.7035,
-        "3": 2.8385
+        "1": -8.701,
+        "3": -9.2337
       },
       "rs_sector_status": "READY"
     },
@@ -500,8 +825,47 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 13.4378,
-        "3": 2.0592
+        "1": 13.9939,
+        "3": 5.0888
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "133820",
+      "name": "화인베스틸",
+      "benchmark_ticker": "1011",
+      "benchmark_name": "금속",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 0.2342,
+        "3": 21.5097
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "137310",
+      "name": "에스디바이오센서",
+      "benchmark_ticker": "1014",
+      "benchmark_name": "의료·정밀기기",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 5.7448,
+        "3": -6.7888
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "139480",
+      "name": "이마트",
+      "benchmark_ticker": "1016",
+      "benchmark_name": "유통",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -5.5098,
+        "3": 6.4186
       },
       "rs_sector_status": "READY"
     },
@@ -513,8 +877,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 6.3413,
-        "3": 7.0721
+        "1": 5.4132,
+        "3": 6.0935
       },
       "rs_sector_status": "READY"
     },
@@ -526,8 +890,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 13.441,
-        "3": 7.499
+        "1": 11.3217,
+        "3": 6.8118
       },
       "rs_sector_status": "READY"
     },
@@ -539,21 +903,21 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": -11.3547,
-        "3": -12.2112
+        "1": -11.157,
+        "3": -12.1886
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "227840",
-      "name": "현대코퍼레이션홀딩스",
-      "benchmark_ticker": "1016",
-      "benchmark_name": "유통",
+      "ticker": "214330",
+      "name": "금호에이치티",
+      "benchmark_ticker": "1015",
+      "benchmark_name": "운송장비·부품",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 10.3022,
-        "3": 18.3738
+        "1": -12.8131,
+        "3": 25.564
       },
       "rs_sector_status": "READY"
     },
@@ -565,21 +929,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 11.4303,
-        "3": 3.9285
-      },
-      "rs_sector_status": "READY"
-    },
-    {
-      "ticker": "271560",
-      "name": "오리온",
-      "benchmark_ticker": "1005",
-      "benchmark_name": "음식료·담배",
-      "selection_mode": "DIRECT_NARROW",
-      "common_ticker": null,
-      "rs_sector_pp": {
-        "1": 0.9454,
-        "3": -5.2164
+        "1": 8.0555,
+        "3": 2.0312
       },
       "rs_sector_status": "READY"
     },
@@ -591,21 +942,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 30.4561,
-        "3": -2.8137
-      },
-      "rs_sector_status": "READY"
-    },
-    {
-      "ticker": "280360",
-      "name": "롯데웰푸드",
-      "benchmark_ticker": "1005",
-      "benchmark_name": "음식료·담배",
-      "selection_mode": "DIRECT_NARROW",
-      "common_ticker": null,
-      "rs_sector_pp": {
-        "1": 9.5337,
-        "3": -5.1387
+        "1": 30.38,
+        "3": -2.9062
       },
       "rs_sector_status": "READY"
     },
@@ -617,8 +955,73 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 4.5725,
-        "3": 9.542
+        "1": 3.0761,
+        "3": 5.5405
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "285130",
+      "name": "SK케미칼",
+      "benchmark_ticker": "1008",
+      "benchmark_name": "화학",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 3.5497,
+        "3": -2.5009
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "298040",
+      "name": "효성중공업",
+      "benchmark_ticker": "1013",
+      "benchmark_name": "전기전자",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 16.1902,
+        "3": -2.4695
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "302440",
+      "name": "SK바이오사이언스",
+      "benchmark_ticker": "1009",
+      "benchmark_name": "제약",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 14.364,
+        "3": 5.0083
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "316140",
+      "name": "우리금융지주",
+      "benchmark_ticker": "1021",
+      "benchmark_name": "금융",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": 4.1279,
+        "3": 2.608
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "330590",
+      "name": "롯데리츠",
+      "benchmark_ticker": "1045",
+      "benchmark_name": "부동산",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -7.8293,
+        "3": 3.2399
       },
       "rs_sector_status": "READY"
     },
@@ -630,34 +1033,47 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 1.0864,
-        "3": 6.3282
+        "1": 1.1234,
+        "3": 6.336
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "373220",
-      "name": "LG에너지솔루션",
-      "benchmark_ticker": "1013",
-      "benchmark_name": "전기전자",
+      "ticker": "344820",
+      "name": "KCC글라스",
+      "benchmark_ticker": "1010",
+      "benchmark_name": "비금속",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 5.0925,
-        "3": 13.6397
+        "1": 1.2869,
+        "3": -2.0105
       },
       "rs_sector_status": "READY"
     },
     {
-      "ticker": "443060",
-      "name": "HD현대마린솔루션",
-      "benchmark_ticker": "1026",
-      "benchmark_name": "일반서비스",
+      "ticker": "381970",
+      "name": "KG모빌리티플랫폼",
+      "benchmark_ticker": "1016",
+      "benchmark_name": "유통",
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 8.608,
-        "3": -10.3869
+        "1": 1.2114,
+        "3": 0.5591
+      },
+      "rs_sector_status": "READY"
+    },
+    {
+      "ticker": "446070",
+      "name": "유니드비티플러스",
+      "benchmark_ticker": "1007",
+      "benchmark_name": "종이·목재",
+      "selection_mode": "DIRECT_NARROW",
+      "common_ticker": null,
+      "rs_sector_pp": {
+        "1": -5.7917,
+        "3": 5.3092
       },
       "rs_sector_status": "READY"
     },
@@ -669,8 +1085,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 12.5687,
-        "3": 15.4308
+        "1": 11.9845,
+        "3": 15.7105
       },
       "rs_sector_status": "READY"
     },
@@ -682,8 +1098,8 @@
       "selection_mode": "DIRECT_NARROW",
       "common_ticker": null,
       "rs_sector_pp": {
-        "1": 13.5403,
-        "3": 9.6994
+        "1": 10.2222,
+        "3": 8.1837
       },
       "rs_sector_status": "READY"
     }

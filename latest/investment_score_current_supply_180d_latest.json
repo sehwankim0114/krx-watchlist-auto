@@ -1,20 +1,232 @@
 {
   "version": "2026-10-18-current-targeted-180d-supply-audit",
-  "generated_at_kst": "2026-12-03T07:06:34+09:00",
+  "generated_at_kst": "2026-12-03T17:44:22+09:00",
   "status": "AUDIT_ONLY_NOT_FOR_GPT_DISPLAY",
-  "source_build_id": "20261203T070226+0900-7adc6620fe",
-  "basis_date": "2026-12-01",
+  "source_build_id": "20261203T173913+0900-9afd48f7bd",
+  "basis_date": "2026-12-02",
   "corp_map_error_type": "",
   "window_start": "2026-06-07",
   "window_end": "2026-12-03",
-  "target_count": 6,
+  "target_count": 22,
   "classification_counts": {
-    "CORP_IDENTITY_UNRESOLVED": 6
+    "CORP_IDENTITY_UNRESOLVED": 17,
+    "COMPLETE_180D_POSITIVE_BURDEN": 5
   },
-  "complete_tickers": [],
+  "complete_tickers": [
+    "001500",
+    "018880",
+    "316140",
+    "338100",
+    "475560"
+  ],
   "production_api_modified": false,
   "production_score_written": false,
   "rows": [
+    {
+      "ticker": "000050",
+      "name": "경방",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "000105",
+      "name": "유한양행우",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 0
+    },
+    {
+      "ticker": "000215",
+      "name": "DL우",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 0
+    },
+    {
+      "ticker": "000225",
+      "name": "유유제약1우",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 0
+    },
+    {
+      "ticker": "000227",
+      "name": "유유제약2우B",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 0
+    },
+    {
+      "ticker": "001500",
+      "name": "현대차증권",
+      "corp_code": "00137997",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "COMPLETE_180D_POSITIVE_BURDEN",
+      "corp_code_exact_stock_match_count": 1,
+      "supply_status": "OK",
+      "supply_level": "경계",
+      "risk_keywords": [
+        "대량보유",
+        "주요주주변동"
+      ],
+      "risk_report_count": 10,
+      "relief_report_match_count": 1,
+      "evidence_reports": [
+        {
+          "rcept_dt": "20260903",
+          "rcept_no": "20260903000269",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260901",
+          "rcept_no": "20260901000040",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260828",
+          "rcept_no": "20260828000205",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260828",
+          "rcept_no": "20260828000185",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260828",
+          "rcept_no": "20260828000166",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260828",
+          "rcept_no": "20260828000127",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260814",
+          "rcept_no": "20260814004014",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260805",
+          "rcept_no": "20260805000486",
+          "report_nm": "주식등의대량보유상황보고서(일반)",
+          "keywords": [
+            "대량보유"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260804",
+          "rcept_no": "20260804000390",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260727",
+          "rcept_no": "20260727000254",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        }
+      ],
+      "chunk_summaries": [
+        {
+          "start": "2026-06-07",
+          "end": "2026-09-04",
+          "complete": true,
+          "pages_fetched": 3,
+          "total_pages": 3,
+          "reports_seen": 214
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-12-03",
+          "complete": true,
+          "pages_fetched": 3,
+          "total_pages": 3,
+          "reports_seen": 215
+        }
+      ]
+    },
+    {
+      "ticker": "003920",
+      "name": "남양유업",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
     {
       "ticker": "004545",
       "name": "깨끗한나라우",
@@ -22,64 +234,411 @@
       "window_start": "2026-06-07",
       "window_end": "2026-12-03",
       "lookback_days": 180,
-      "source_build_id": "20261203T070226+0900-7adc6620fe",
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
       "audit_status": "CORP_IDENTITY_UNRESOLVED",
       "corp_code_exact_stock_match_count": 0
     },
     {
-      "ticker": "005745",
-      "name": "크라운해태홀딩스우",
+      "ticker": "006280",
+      "name": "녹십자",
       "corp_code": "",
       "window_start": "2026-06-07",
       "window_end": "2026-12-03",
       "lookback_days": 180,
-      "source_build_id": "20261203T070226+0900-7adc6620fe",
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "008775",
+      "name": "호텔신라우",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
       "audit_status": "CORP_IDENTITY_UNRESOLVED",
       "corp_code_exact_stock_match_count": 0
     },
     {
-      "ticker": "053210",
-      "name": "스카이라이프",
+      "ticker": "010100",
+      "name": "한국무브넥스",
       "corp_code": "",
       "window_start": "2026-06-07",
       "window_end": "2026-12-03",
       "lookback_days": 180,
-      "source_build_id": "20261203T070226+0900-7adc6620fe",
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
       "audit_status": "CORP_IDENTITY_UNRESOLVED",
       "corp_code_exact_stock_match_count": 1
     },
     {
-      "ticker": "227840",
-      "name": "현대코퍼레이션홀딩스",
+      "ticker": "011170",
+      "name": "롯데케미칼",
       "corp_code": "",
       "window_start": "2026-06-07",
       "window_end": "2026-12-03",
       "lookback_days": 180,
-      "source_build_id": "20261203T070226+0900-7adc6620fe",
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
       "audit_status": "CORP_IDENTITY_UNRESOLVED",
       "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "014830",
+      "name": "유니드",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "018880",
+      "name": "한온시스템",
+      "corp_code": "00161125",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "COMPLETE_180D_POSITIVE_BURDEN",
+      "corp_code_exact_stock_match_count": 1,
+      "supply_status": "OK",
+      "supply_level": "주의",
+      "risk_keywords": [
+        "주요주주변동"
+      ],
+      "risk_report_count": 1,
+      "relief_report_match_count": 0,
+      "evidence_reports": [
+        {
+          "rcept_dt": "20260626",
+          "rcept_no": "20260626000431",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        }
+      ],
+      "chunk_summaries": [
+        {
+          "start": "2026-06-07",
+          "end": "2026-09-04",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 14
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-12-03",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 6
+        }
+      ]
+    },
+    {
+      "ticker": "069620",
+      "name": "대웅제약",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "123890",
+      "name": "한국자산신탁",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "302440",
+      "name": "SK바이오사이언스",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "316140",
+      "name": "우리금융지주",
+      "corp_code": "01350869",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "COMPLETE_180D_POSITIVE_BURDEN",
+      "corp_code_exact_stock_match_count": 1,
+      "supply_status": "OK",
+      "supply_level": "경계",
+      "risk_keywords": [
+        "주요주주변동"
+      ],
+      "risk_report_count": 11,
+      "relief_report_match_count": 2,
+      "evidence_reports": [
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000054",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000050",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000046",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000042",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000039",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000038",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000033",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000029",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000025",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000021",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        },
+        {
+          "rcept_dt": "20260902",
+          "rcept_no": "20260902000008",
+          "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "keywords": [
+            "주요주주변동"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        }
+      ],
+      "chunk_summaries": [
+        {
+          "start": "2026-06-07",
+          "end": "2026-09-04",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 53
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-12-03",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 21
+        }
+      ]
     },
     {
       "ticker": "338100",
       "name": "NH프라임리츠",
+      "corp_code": "01391033",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "COMPLETE_180D_POSITIVE_BURDEN",
+      "corp_code_exact_stock_match_count": 1,
+      "supply_status": "OK",
+      "supply_level": "주의",
+      "risk_keywords": [
+        "대량보유"
+      ],
+      "risk_report_count": 1,
+      "relief_report_match_count": 0,
+      "evidence_reports": [
+        {
+          "rcept_dt": "20260608",
+          "rcept_no": "20260608000458",
+          "report_nm": "주식등의대량보유상황보고서(약식)",
+          "keywords": [
+            "대량보유"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        }
+      ],
+      "chunk_summaries": [
+        {
+          "start": "2026-06-07",
+          "end": "2026-09-04",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 18
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-12-03",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 9
+        }
+      ]
+    },
+    {
+      "ticker": "344820",
+      "name": "KCC글라스",
       "corp_code": "",
       "window_start": "2026-06-07",
       "window_end": "2026-12-03",
       "lookback_days": 180,
-      "source_build_id": "20261203T070226+0900-7adc6620fe",
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "CORP_IDENTITY_UNRESOLVED",
+      "corp_code_exact_stock_match_count": 1
+    },
+    {
+      "ticker": "446070",
+      "name": "유니드비티플러스",
+      "corp_code": "",
+      "window_start": "2026-06-07",
+      "window_end": "2026-12-03",
+      "lookback_days": 180,
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
       "audit_status": "CORP_IDENTITY_UNRESOLVED",
       "corp_code_exact_stock_match_count": 1
     },
     {
       "ticker": "475560",
       "name": "더본코리아",
-      "corp_code": "",
+      "corp_code": "00968607",
       "window_start": "2026-06-07",
       "window_end": "2026-12-03",
       "lookback_days": 180,
-      "source_build_id": "20261203T070226+0900-7adc6620fe",
-      "audit_status": "CORP_IDENTITY_UNRESOLVED",
-      "corp_code_exact_stock_match_count": 1
+      "source_build_id": "20261203T173913+0900-9afd48f7bd",
+      "audit_status": "COMPLETE_180D_POSITIVE_BURDEN",
+      "corp_code_exact_stock_match_count": 1,
+      "supply_status": "OK",
+      "supply_level": "주의",
+      "risk_keywords": [
+        "대량보유"
+      ],
+      "risk_report_count": 1,
+      "relief_report_match_count": 0,
+      "evidence_reports": [
+        {
+          "rcept_dt": "20260828",
+          "rcept_no": "20260828001907",
+          "report_nm": "주식등의대량보유상황보고서(일반)",
+          "keywords": [
+            "대량보유"
+          ],
+          "severity": 1,
+          "relief_flag": false
+        }
+      ],
+      "chunk_summaries": [
+        {
+          "start": "2026-06-07",
+          "end": "2026-09-04",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 2
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-12-03",
+          "complete": true,
+          "pages_fetched": 1,
+          "total_pages": 1,
+          "reports_seen": 1
+        }
+      ]
     }
   ]
 }

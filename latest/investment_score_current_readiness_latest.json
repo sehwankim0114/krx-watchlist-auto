@@ -1,8 +1,8 @@
 {
   "version": "2026-10-18-v8.8-current-universe-official-da-supply-overlay-audit",
-  "generated_at_kst": "2026-12-03T17:45:06+09:00",
+  "generated_at_kst": "2026-12-03T19:25:38+09:00",
   "status": "AUDIT_ONLY_NOT_FOR_GPT_DISPLAY",
-  "source_build_id": "20261203T173913+0900-9afd48f7bd",
+  "source_build_id": "20261203T192421+0900-aa62b8afe0",
   "source_rules_sha256": "f96806bab26cedffa87a5749ebef0c04548871f8f28a22bac77a7e0b280f3fdf",
   "basis_date": "2026-12-02",
   "policy_version": "2026-09-13-v8.8.0-explicit-100-point-scoring-contract",
@@ -43,10 +43,6 @@
     [
       "최근 3년 매출 성장률:MISSING_3Y_REVENUE",
       50
-    ],
-    [
-      "하루평균 절대등락률:MISSING_ELASTICITY",
-      49
     ],
     [
       "영업이익 성장과 흑자 여부:MISSING_OP_PROFIT",
@@ -94,6 +90,10 @@
     ],
     [
       "순현금·기업가치 상태:NETCASH_INPUT:NO_EXACT_CANDIDATE",
+      42
+    ],
+    [
+      "하루평균 절대등락률:MISSING_ELASTICITY",
       42
     ],
     [
@@ -148,13 +148,13 @@
     "mean": null,
     "max": null
   },
-  "price_elasticity_source_basis_date": "2026-12-01",
-  "price_elasticity_source_ready_tickers": 52,
-  "price_elasticity_source_limited_tickers": 0,
-  "price_elasticity_basis_matches_current": false,
+  "price_elasticity_source_basis_date": "2026-12-02",
+  "price_elasticity_source_ready_tickers": 42,
+  "price_elasticity_source_limited_tickers": 42,
+  "price_elasticity_basis_matches_current": true,
   "promotion_blockers": [
     "LIMITED_SCORE_COMPONENTS_REMAIN",
-    "PRICE_ELASTICITY_BASIS_STALE",
+    "PRICE_ELASTICITY_SOURCE_PARTIAL",
     "OCF_ANNUAL_REPORT_YEAR_MISMATCH",
     "PRODUCTION_SCORE_ADOPTION_AND_GPT_E2E_NOT_DONE"
   ],

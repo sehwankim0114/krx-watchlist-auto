@@ -1,8 +1,8 @@
 {
   "contract_version": "2026-10-21-confirmed-swing-low-3x3-close-trigger-v1",
   "status": "READY_REFERENCE_ONLY",
-  "basis_date": "2026-12-01",
-  "row_count": 180,
+  "basis_date": "2026-12-02",
+  "row_count": 217,
   "pivot_definition": "STRICT_LOW_BELOW_3_PREVIOUS_AND_3_FOLLOWING_COMPLETE_BARS",
   "confirmation_lag_sessions": 3,
   "breach_basis": "OFFICIAL_DAILY_CLOSE_LE_PIVOT_LOW",
@@ -14,17 +14,17 @@
   "standalone_swing_table_enabled": false,
   "rows": [
     {
-      "ticker": "000080",
+      "ticker": "000050",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-24",
-        "confirmation_date": "2026-11-27",
-        "pivot_low": 15700.0,
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 7060.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 25
+      "confirmed_pivot_count": 19
     },
     {
       "ticker": "000100",
@@ -40,6 +40,71 @@
       "confirmed_pivot_count": 24
     },
     {
+      "ticker": "000105",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 62000.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 23
+    },
+    {
+      "ticker": "000180",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-24",
+        "confirmation_date": "2026-11-27",
+        "pivot_low": 5410.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 22
+    },
+    {
+      "ticker": "000215",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 18080.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 18
+    },
+    {
+      "ticker": "000225",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 3280.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 27
+    },
+    {
+      "ticker": "000227",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 7010.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 27
+    },
+    {
       "ticker": "000270",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -53,17 +118,43 @@
       "confirmed_pivot_count": 21
     },
     {
-      "ticker": "000660",
+      "ticker": "000490",
       "reference": {
         "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-11-17",
-        "confirmation_date": "2026-11-20",
-        "pivot_low": 1092000.0,
-        "first_close_breach_date": "2026-11-23",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 5340.0,
+        "first_close_breach_date": "2026-11-30",
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 27
+      "confirmed_pivot_count": 21
+    },
+    {
+      "ticker": "000500",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 195000.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
+      "ticker": "000660",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 1022000.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 28
     },
     {
       "ticker": "000810",
@@ -108,14 +199,14 @@
       "ticker": "001080",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-03",
-        "confirmation_date": "2026-11-06",
-        "pivot_low": 3510.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 4860.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 27
+      "confirmed_pivot_count": 28
     },
     {
       "ticker": "001440",
@@ -134,14 +225,27 @@
       "ticker": "001500",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 6600.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 6650.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 28
+      "confirmed_pivot_count": 29
+    },
+    {
+      "ticker": "001680",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-24",
+        "confirmation_date": "2026-11-27",
+        "pivot_low": 15680.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
     },
     {
       "ticker": "001820",
@@ -155,6 +259,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 20
+    },
+    {
+      "ticker": "001940",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-17",
+        "confirmation_date": "2026-11-20",
+        "pivot_low": 26500.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 18
     },
     {
       "ticker": "002220",
@@ -209,6 +326,19 @@
       "confirmed_pivot_count": 22
     },
     {
+      "ticker": "002450",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-18",
+        "confirmation_date": "2026-11-23",
+        "pivot_low": 909.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 21
+    },
+    {
       "ticker": "002900",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -220,19 +350,6 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 26
-    },
-    {
-      "ticker": "003030",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-25",
-        "confirmation_date": "2026-11-30",
-        "pivot_low": 95200.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 20
     },
     {
       "ticker": "003230",
@@ -300,6 +417,19 @@
       "confirmed_pivot_count": 22
     },
     {
+      "ticker": "003580",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 1182.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 26
+    },
+    {
       "ticker": "003670",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -311,6 +441,32 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 26
+    },
+    {
+      "ticker": "003680",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 3050.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 21
+    },
+    {
+      "ticker": "003920",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 40350.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 22
     },
     {
       "ticker": "004020",
@@ -326,25 +482,25 @@
       "confirmed_pivot_count": 25
     },
     {
-      "ticker": "004080",
-      "reference": {
-        "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-11-18",
-        "confirmation_date": "2026-11-23",
-        "pivot_low": 14210.0,
-        "first_close_breach_date": "2026-11-30",
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 24
-    },
-    {
       "ticker": "004170",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-11",
-        "confirmation_date": "2026-11-16",
-        "pivot_low": 230000.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 250500.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 21
+    },
+    {
+      "ticker": "004410",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 1300.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
@@ -378,6 +534,19 @@
       "confirmed_pivot_count": 24
     },
     {
+      "ticker": "004710",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 4705.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 21
+    },
+    {
       "ticker": "004830",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -389,19 +558,6 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 23
-    },
-    {
-      "ticker": "004990",
-      "reference": {
-        "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-11-12",
-        "confirmation_date": "2026-11-17",
-        "pivot_low": 21800.0,
-        "first_close_breach_date": "2026-11-23",
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 18
     },
     {
       "ticker": "005090",
@@ -456,69 +612,30 @@
       "confirmed_pivot_count": 30
     },
     {
-      "ticker": "005430",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-26",
-        "confirmation_date": "2026-12-01",
-        "pivot_low": 96300.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 23
-    },
-    {
-      "ticker": "005490",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 239500.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 22
-    },
-    {
-      "ticker": "005745",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 4400.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 24
-    },
-    {
       "ticker": "005830",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 156200.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 156900.0,
         "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 24
-    },
-    {
-      "ticker": "005930",
-      "reference": {
-        "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-11-06",
-        "confirmation_date": "2026-11-11",
-        "pivot_low": 179200.0,
-        "first_close_breach_date": "2026-11-23",
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 25
+    },
+    {
+      "ticker": "005930",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 169000.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 26
     },
     {
       "ticker": "005935",
@@ -549,15 +666,28 @@
     {
       "ticker": "006260",
       "reference": {
-        "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-11-06",
-        "confirmation_date": "2026-11-11",
-        "pivot_low": 166200.0,
-        "first_close_breach_date": "2026-11-23",
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 153600.0,
+        "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 19
+      "confirmed_pivot_count": 20
+    },
+    {
+      "ticker": "006280",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 120000.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
     },
     {
       "ticker": "006360",
@@ -651,30 +781,69 @@
       "confirmed_pivot_count": 25
     },
     {
+      "ticker": "007660",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 63200.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 26
+    },
+    {
       "ticker": "007810",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-06",
-        "confirmation_date": "2026-11-11",
-        "pivot_low": 56600.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 70800.0,
         "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 22
+    },
+    {
+      "ticker": "008770",
+      "reference": {
+        "status": "REFERENCE_BREACHED",
+        "pivot_date": "2026-11-24",
+        "confirmation_date": "2026-11-27",
+        "pivot_low": 36300.0,
+        "first_close_breach_date": "2026-12-02",
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 21
     },
     {
-      "ticker": "008770",
+      "ticker": "008775",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-24",
-        "confirmation_date": "2026-11-27",
-        "pivot_low": 36300.0,
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 26400.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 21
+      "confirmed_pivot_count": 23
+    },
+    {
+      "ticker": "008830",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 5190.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 26
     },
     {
       "ticker": "008870",
@@ -768,6 +937,19 @@
       "confirmed_pivot_count": 23
     },
     {
+      "ticker": "010100",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 2770.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
       "ticker": "010120",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -836,14 +1018,27 @@
       "ticker": "011070",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 250000.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 254500.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 21
+      "confirmed_pivot_count": 22
+    },
+    {
+      "ticker": "011170",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 42200.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
     },
     {
       "ticker": "011200",
@@ -898,6 +1093,45 @@
       "confirmed_pivot_count": 27
     },
     {
+      "ticker": "013520",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-26",
+        "confirmation_date": "2026-12-01",
+        "pivot_low": 1762.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 20
+    },
+    {
+      "ticker": "013570",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 3690.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 27
+    },
+    {
+      "ticker": "014830",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 47900.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 20
+    },
+    {
       "ticker": "016360",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -911,6 +1145,32 @@
       "confirmed_pivot_count": 29
     },
     {
+      "ticker": "016380",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 4030.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
+      "ticker": "017900",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 5960.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 26
+    },
+    {
       "ticker": "018260",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -922,6 +1182,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 29
+    },
+    {
+      "ticker": "018880",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 2820.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 23
     },
     {
       "ticker": "020120",
@@ -963,6 +1236,19 @@
       "confirmed_pivot_count": 25
     },
     {
+      "ticker": "024070",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 1600.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 27
+    },
+    {
       "ticker": "026890",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -974,19 +1260,6 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 23
-    },
-    {
-      "ticker": "026960",
-      "reference": {
-        "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-11-24",
-        "confirmation_date": "2026-11-27",
-        "pivot_low": 25850.0,
-        "first_close_breach_date": "2026-11-30",
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 18
     },
     {
       "ticker": "028050",
@@ -1041,13 +1314,26 @@
       "confirmed_pivot_count": 28
     },
     {
-      "ticker": "030200",
+      "ticker": "031330",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 43400.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 6620.0,
         "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
+      "ticker": "032350",
+      "reference": {
+        "status": "REFERENCE_BREACHED",
+        "pivot_date": "2026-11-17",
+        "confirmation_date": "2026-11-20",
+        "pivot_low": 9610.0,
+        "first_close_breach_date": "2026-12-01",
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
@@ -1061,6 +1347,19 @@
         "confirmation_date": "2026-11-26",
         "pivot_low": 14460.0,
         "first_close_breach_date": "2026-11-30",
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
+      "ticker": "032820",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 7820.0,
+        "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
@@ -1082,11 +1381,11 @@
     {
       "ticker": "033780",
       "reference": {
-        "status": "REFERENCE_UNBREACHED",
+        "status": "REFERENCE_BREACHED",
         "pivot_date": "2026-11-12",
         "confirmation_date": "2026-11-17",
         "pivot_low": 170500.0,
-        "first_close_breach_date": null,
+        "first_close_breach_date": "2026-12-02",
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
@@ -1106,12 +1405,51 @@
       "confirmed_pivot_count": 24
     },
     {
+      "ticker": "034230",
+      "reference": {
+        "status": "REFERENCE_BREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 10650.0,
+        "first_close_breach_date": "2026-12-01",
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 28
+    },
+    {
+      "ticker": "034310",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 10900.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
       "ticker": "034730",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
         "pivot_date": "2026-11-25",
         "confirmation_date": "2026-11-30",
         "pivot_low": 424500.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
+    },
+    {
+      "ticker": "035150",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 8810.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
@@ -1145,19 +1483,6 @@
       "confirmed_pivot_count": 24
     },
     {
-      "ticker": "036460",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-24",
-        "confirmation_date": "2026-11-27",
-        "pivot_low": 34650.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 22
-    },
-    {
       "ticker": "036930",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -1184,6 +1509,32 @@
       "confirmed_pivot_count": 23
     },
     {
+      "ticker": "038500",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 5010.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 21
+    },
+    {
+      "ticker": "039490",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 183000.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 26
+    },
+    {
       "ticker": "042660",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -1194,20 +1545,20 @@
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 22
+      "confirmed_pivot_count": 21
     },
     {
       "ticker": "042700",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
         "pivot_low": 145900.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 27
+      "confirmed_pivot_count": 28
     },
     {
       "ticker": "047810",
@@ -1221,6 +1572,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 25
+    },
+    {
+      "ticker": "048410",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 5670.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 23
     },
     {
       "ticker": "051630",
@@ -1249,30 +1613,17 @@
       "confirmed_pivot_count": 24
     },
     {
-      "ticker": "053210",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 3545.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 20
-    },
-    {
       "ticker": "055550",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 81800.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 82300.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 26
+      "confirmed_pivot_count": 27
     },
     {
       "ticker": "060370",
@@ -1379,6 +1730,32 @@
       "confirmed_pivot_count": 28
     },
     {
+      "ticker": "068290",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 5470.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 26
+    },
+    {
+      "ticker": "069620",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 90400.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 21
+    },
+    {
       "ticker": "069960",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -1405,17 +1782,43 @@
       "confirmed_pivot_count": 27
     },
     {
-      "ticker": "073240",
+      "ticker": "071970",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
         "pivot_date": "2026-11-23",
         "confirmation_date": "2026-11-26",
-        "pivot_low": 4900.0,
+        "pivot_low": 29450.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 23
+      "confirmed_pivot_count": 28
+    },
+    {
+      "ticker": "072130",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 3670.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
+    },
+    {
+      "ticker": "073240",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 4840.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
     },
     {
       "ticker": "077500",
@@ -1441,7 +1844,7 @@
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 24
+      "confirmed_pivot_count": 23
     },
     {
       "ticker": "079550",
@@ -1485,28 +1888,15 @@
     {
       "ticker": "084010",
       "reference": {
-        "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-10-29",
-        "confirmation_date": "2026-11-03",
-        "pivot_low": 8120.0,
-        "first_close_breach_date": "2026-11-05",
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 14
-    },
-    {
-      "ticker": "084870",
-      "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-24",
-        "confirmation_date": "2026-11-27",
-        "pivot_low": 2040.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 6910.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 28
+      "confirmed_pivot_count": 15
     },
     {
       "ticker": "085620",
@@ -1522,17 +1912,17 @@
       "confirmed_pivot_count": 24
     },
     {
-      "ticker": "086520",
+      "ticker": "086280",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
         "pivot_date": "2026-11-23",
         "confirmation_date": "2026-11-26",
-        "pivot_low": 61500.0,
+        "pivot_low": 189250.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 25
+      "confirmed_pivot_count": 27
     },
     {
       "ticker": "086790",
@@ -1546,19 +1936,6 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 22
-    },
-    {
-      "ticker": "087010",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-25",
-        "confirmation_date": "2026-11-30",
-        "pivot_low": 76200.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 28
     },
     {
       "ticker": "089590",
@@ -1654,28 +2031,15 @@
     {
       "ticker": "105560",
       "reference": {
-        "status": "REFERENCE_BREACHED",
-        "pivot_date": "2026-11-06",
-        "confirmation_date": "2026-11-11",
-        "pivot_low": 145100.0,
-        "first_close_breach_date": "2026-11-23",
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 21
-    },
-    {
-      "ticker": "108490",
-      "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-17",
-        "confirmation_date": "2026-11-20",
-        "pivot_low": 204000.0,
+        "pivot_date": "2026-11-27",
+        "confirmation_date": "2026-12-02",
+        "pivot_low": 142300.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 25
+      "confirmed_pivot_count": 22
     },
     {
       "ticker": "111770",
@@ -1717,6 +2081,19 @@
       "confirmed_pivot_count": 22
     },
     {
+      "ticker": "123890",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 2065.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 17
+    },
+    {
       "ticker": "128940",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -1730,6 +2107,32 @@
       "confirmed_pivot_count": 24
     },
     {
+      "ticker": "133820",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 852.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
+      "ticker": "137310",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-24",
+        "confirmation_date": "2026-11-27",
+        "pivot_low": 6730.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
+    },
+    {
       "ticker": "138930",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -1741,6 +2144,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 23
+    },
+    {
+      "ticker": "139480",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 61000.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 25
     },
     {
       "ticker": "145020",
@@ -1834,19 +2250,6 @@
       "confirmed_pivot_count": 26
     },
     {
-      "ticker": "204620",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-18",
-        "confirmation_date": "2026-11-23",
-        "pivot_low": 4810.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 23
-    },
-    {
       "ticker": "207940",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -1858,6 +2261,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 24
+    },
+    {
+      "ticker": "214330",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 4905.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 15
     },
     {
       "ticker": "214450",
@@ -1873,19 +2289,6 @@
       "confirmed_pivot_count": 24
     },
     {
-      "ticker": "227840",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 11940.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 22
-    },
-    {
       "ticker": "237690",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -1897,19 +2300,6 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 25
-    },
-    {
-      "ticker": "241560",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 47100.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 22
     },
     {
       "ticker": "259960",
@@ -1964,6 +2354,19 @@
       "confirmed_pivot_count": 24
     },
     {
+      "ticker": "267270",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 72600.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 21
+    },
+    {
       "ticker": "267850",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -2016,19 +2419,6 @@
       "confirmed_pivot_count": 20
     },
     {
-      "ticker": "280360",
-      "reference": {
-        "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-10",
-        "confirmation_date": "2026-11-13",
-        "pivot_low": 116600.0,
-        "first_close_breach_date": null,
-        "first_missing_or_invalid_bar_date": null,
-        "actual_trailing_stop": null
-      },
-      "confirmed_pivot_count": 23
-    },
-    {
       "ticker": "282330",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
@@ -2040,6 +2430,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 24
+    },
+    {
+      "ticker": "285130",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 36900.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 20
     },
     {
       "ticker": "293490",
@@ -2079,6 +2482,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 20
+    },
+    {
+      "ticker": "302440",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-24",
+        "confirmation_date": "2026-11-27",
+        "pivot_low": 36350.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
     },
     {
       "ticker": "307950",
@@ -2172,6 +2588,19 @@
       "confirmed_pivot_count": 22
     },
     {
+      "ticker": "330590",
+      "reference": {
+        "status": "REFERENCE_BREACHED",
+        "pivot_date": "2026-11-12",
+        "confirmation_date": "2026-11-17",
+        "pivot_low": 3410.0,
+        "first_close_breach_date": "2026-11-23",
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 23
+    },
+    {
       "ticker": "338100",
       "reference": {
         "status": "REFERENCE_BREACHED",
@@ -2183,6 +2612,32 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 28
+    },
+    {
+      "ticker": "344820",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 20200.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 15
+    },
+    {
+      "ticker": "347850",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-23",
+        "confirmation_date": "2026-11-26",
+        "pivot_low": 30650.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 27
     },
     {
       "ticker": "352820",
@@ -2224,17 +2679,30 @@
       "confirmed_pivot_count": 26
     },
     {
-      "ticker": "377300",
+      "ticker": "381970",
       "reference": {
         "status": "REFERENCE_UNBREACHED",
-        "pivot_date": "2026-11-23",
-        "confirmation_date": "2026-11-26",
-        "pivot_low": 31650.0,
+        "pivot_date": "2026-11-26",
+        "confirmation_date": "2026-12-01",
+        "pivot_low": 4990.0,
         "first_close_breach_date": null,
         "first_missing_or_invalid_bar_date": null,
         "actual_trailing_stop": null
       },
-      "confirmed_pivot_count": 26
+      "confirmed_pivot_count": 22
+    },
+    {
+      "ticker": "389260",
+      "reference": {
+        "status": "REFERENCE_UNBREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 11020.0,
+        "first_close_breach_date": null,
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 23
     },
     {
       "ticker": "402340",
@@ -2287,6 +2755,19 @@
         "actual_trailing_stop": null
       },
       "confirmed_pivot_count": 27
+    },
+    {
+      "ticker": "446070",
+      "reference": {
+        "status": "REFERENCE_BREACHED",
+        "pivot_date": "2026-11-25",
+        "confirmation_date": "2026-11-30",
+        "pivot_low": 3460.0,
+        "first_close_breach_date": "2026-12-02",
+        "first_missing_or_invalid_bar_date": null,
+        "actual_trailing_stop": null
+      },
+      "confirmed_pivot_count": 24
     },
     {
       "ticker": "454910",
